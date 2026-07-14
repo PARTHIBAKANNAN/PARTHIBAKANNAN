@@ -1,6 +1,6 @@
 # Parthibakannan S
 
-**Gen AI Engineer** | Azure & LLM Specialist | Production-Scale RAG & Agentic AI  
+**Gen AI Engineer** | RAG & Agentic AI  
 Anthropic Claude Certified Architect | Microsoft Azure AI Engineer Certified
 
 [![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-Visit-blue?style=flat-square)](https://parthibakannan-portfolio.pages.dev/)
@@ -22,10 +22,10 @@ Gen AI engineer with **1.9+ years** building and shipping production LLM applica
 ## 🏆 Certifications & Education
 
 ### Certifications
-- **Claude Certified Architect – Foundations** — Anthropic (2025)
-- **Azure AI Engineer Associate (AI-102)** — Microsoft (2024)
-- **Azure AI Fundamentals (AI-900)** — Microsoft (2024)
-- **Azure Fundamentals (AZ-900)** — Microsoft (2024)
+- **Claude Certified Architect – Foundations** — Anthropic 
+- **Azure AI Engineer Associate (AI-102)** — Microsoft 
+- **Azure AI Fundamentals (AI-900)** — Microsoft 
+- **Azure Fundamentals (AZ-900)** — Microsoft 
 
 ### Education
 - **Diploma in Programming** — IIT Madras (Online), 2025
