@@ -12,7 +12,7 @@ Anthropic Claude Certified Architect | Microsoft Azure AI Engineer Certified
 
 ## 👋 About Me
 
-Gen AI engineer with **1.9+ years** building and shipping production LLM applications on Azure for enterprise healthcare (CVS Health). Specialized in RAG systems, agentic AI workflows, and embedding LLM features into large-scale applications. Full-stack delivery in Python and .NET with focus on making AI production-ready at enterprise scale.
+Gen AI engineer with **2+ years** building and shipping production LLM applications on Azure for enterprise healthcare (CVS Health). Specialized in RAG systems, agentic AI workflows, and embedding LLM features into large-scale applications. Full-stack delivery in Python and .NET with focus on making AI production-ready at enterprise scale.
 
 🎓 **IIT Madras Diploma in Programming** | **B.Tech CSE** | Based in **Chennai, India**  
 📱 **+91 91235 91335** | 📧 **parthibakannan.s@cognizant.com** | **parthisivaram45@gmail.com**
