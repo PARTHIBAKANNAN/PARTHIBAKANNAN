@@ -1,293 +1,138 @@
-# Parthibakannan S
+<div align="center">
 
-**Gen AI Engineer** | RAG & Agentic AI  
-Anthropic Claude Certified Architect | Microsoft Azure AI Engineer Certified
+  <!-- Header Cyber Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=220&section=header&text=Parthibakannan%20S&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Gen%20AI%20Developer%20%7C%20Quantitative%20Systems%20Architect%20%7C%20Azure%20AI%20Engineer&descFontSize=16&descAlignY=60&descAlign=50" width="100%" />
 
-[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-Visit-blue?style=flat-square)](https://parthibakannan-portfolio.pages.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/parthibakannan-s/)
-[![GitHub](https://img.shields.io/badge/GitHub-PARTHIBAKANNAN-181717?style=flat-square&logo=github)](https://github.com/PARTHIBAKANNAN)
-[![Secondary](https://img.shields.io/badge/GitHub-parthicts07-181717?style=flat-square&logo=github)](https://github.com/parthicts07)
+  <!-- Action Badges -->
+  <p align="center">
+    <a href="https://parthibakannan-portfolio.pages.dev/"><img src="https://img.shields.io/badge/🌐_Live_Portfolio-parthibakannan--portfolio.pages.dev-7C5CFF?style=for-the-badge&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/parthibakannan-s"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:parthisivaram45@gmail.com"><img src="https://img.shields.io/badge/Email-parthisivaram45@gmail.com-1FC7C0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
 
----
+  <p align="center">
+    <img src="https://img.shields.io/badge/Gen_AI_Developer-Cognizant-blue?style=flat-square&logo=cognizant&logoColor=white" />
+    <img src="https://img.shields.io/badge/Global_ADM_Star-Award_2025-FFB800?style=flat-square&logo=trophy&logoColor=black" />
+    <img src="https://img.shields.io/badge/IIT_Madras-Diploma_in_Programming-FF8A00?style=flat-square" />
+    <img src="https://img.shields.io/badge/Location-Chennai%2C_India-1FC7C0?style=flat-square" />
+    <img src="https://img.shields.io/badge/Status-🟢_Open_to_Roles-0FA968?style=flat-square" />
+  </p>
 
-## 👋 About Me
-
-Gen AI engineer with **2+ years** building and shipping production LLM applications on Azure for enterprise healthcare (CVS Health). Specialized in RAG systems, agentic AI workflows, and embedding LLM features into large-scale applications. Full-stack delivery in Python and .NET with focus on making AI production-ready at enterprise scale.
-
-🎓 **IIT Madras Diploma in Programming** | **B.Tech CSE** | Based in **Chennai, India**  
-📱 **+91 91235 91335** | 📧 **parthibakannan.s@cognizant.com** | **parthisivaram45@gmail.com**
-
----
-
-## 🏆 Certifications & Education
-
-### Certifications
-- **Claude Certified Architect – Foundations** — Anthropic 
-- **Azure AI Engineer Associate (AI-102)** — Microsoft 
-- **Azure AI Fundamentals (AI-900)** — Microsoft 
-- **Azure Fundamentals (AZ-900)** — Microsoft 
-
-### Education
-- **Diploma in Programming** — IIT Madras (Online), 2025
-- **B.Tech, Computer Science & Engineering** — Dr. MGR Educational & Research Institute, 2024
+</div>
 
 ---
 
-## 🛠️ Technical Skills & Tools
+### 👨‍💻 About Me
 
-### 🤖 AI / LLM
-**Core LLM & RAG:**
-- RAG (chunking, hybrid search, reranking, citations)
-- Agentic AI (ReAct, multi-agent orchestration, MCP)
-- Prompt Engineering
-- Embeddings & Vector Search
-- LLM Evaluation
+Microsoft-certified **Azure AI Engineer**, **Gen AI Developer at Cognizant**, and **Quantitative Systems Architect** with 2+ years building enterprise RAG pipelines, autonomous agents, and low-latency algorithmic trading terminals.
 
-**LLM Platforms:**
-![Claude API](https://img.shields.io/badge/Claude%20API-342E37?style=flat-square&logo=anthropic)
-![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=flat-square&logo=microsoft-azure)
-![GPT4/5](https://img.shields.io/badge/GPT--4%2F5-412991?style=flat-square)
-![Google Vertex AI](https://img.shields.io/badge/Google%20Vertex%20AI-EA4335?style=flat-square&logo=google-cloud)
-![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=flat-square&logo=amazon-aws)
-
-**Frameworks & Libraries:**
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface)
-![Ollama](https://img.shields.io/badge/Ollama-282828?style=flat-square)
-
-**Models:**
-- Claude Haiku / Sonnet / Opus
-- GPT-4 / GPT-5
-- scikit-learn
-- MediaPipe
+- 🏢 **Enterprise Impact**: Architected hybrid (BM25 + vector) search systems on Azure AI Search indexing **10,00,000+ contracts** for an enterprise healthcare platform serving **CVS Health**.
+- ⚡ **Quant & Low-Latency**: Engineered **PulseHunter** (210+ stocks & live canvas charts streamed in 250ms with Google Gemini 3.6 Flash Copilot) and **NUKEBOX** (21 autonomous options strategies backtested on 365 days of 1-minute historical data).
+- 🏆 **Recognition**: Honored with the global **Cognizant ADM GenC Star Award (2025)**.
+- 🎓 **Education**: **Diploma in Programming from IIT Madras** & B.Tech in Computer Science from Dr. M.G.R. ERI.
 
 ---
 
-### 💻 AI Coding Tools & IDEs
-![Claude Code](https://img.shields.io/badge/Claude%20Code-342E37?style=flat-square&logo=anthropic)
-![Claude CLI](https://img.shields.io/badge/Claude%20CLI-342E37?style=flat-square&logo=anthropic)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000?style=flat-square&logo=github)
-![Cursor](https://img.shields.io/badge/Cursor-000?style=flat-square)
-![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square)
-![Gemini Code Assist](https://img.shields.io/badge/Gemini%20Code%20Assist-EA4335?style=flat-square&logo=google)
+### ⚡ Flagship Quantitative & AI Platforms (Live Systems)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">⚡ PulseHunter · TradeDashBoard</h3>
+      <p align="center"><b>Institutional Quant Momentum Scanner & AI Copilot</b></p>
+      <p align="center">
+        <a href="https://trading-dashboard-1.duckdns.org/"><img src="https://img.shields.io/badge/Live_Terminal-trading--dashboard--1.duckdns.org-0FA968?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+        <a href="https://github.com/PARTHIBAKANNAN/TradeDashBoard"><img src="https://img.shields.io/badge/GitHub-TradeDashBoard-7C5CFF?style=flat-square&logo=github&logoColor=white" /></a>
+      </p>
+      <ul>
+        <li><b>210+ Indian Equity Stocks</b> monitored with high-performance HTML5 canvas range rendering.</li>
+        <li><b>FYERS API v3 WebSocket BFF</b> ingesting millisecond binary ticks with 0 client credential leakage.</li>
+        <li><b>In-Memory Math Engine</b> computing Intraday Relative Strength (IRS) & ORB C1–C4 ranges.</li>
+        <li><b>Google Gemini 3.6 Flash Copilot</b> embedded for real-time market regime insights.</li>
+        <li><b>250ms Thread-Safe Delta Streams</b> to React frontend.</li>
+      </ul>
+      <p><b>Tech:</b> <code>Python</code> <code>FastAPI</code> <code>WebSockets</code> <code>Gemini 3.6 Flash</code> <code>React</code> <code>Canvas 2D</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📊 NUKEBOX · OptionsSimulator</h3>
+      <p align="center"><b>Autonomous Quantitative Derivatives Execution Engine</b></p>
+      <p align="center">
+        <a href="https://trading-dashboard-1.duckdns.org/options-simulator/"><img src="https://img.shields.io/badge/Live_Terminal-options--simulator-0FA968?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+        <a href="https://github.com/PARTHIBAKANNAN/OptionsSimulator"><img src="https://img.shields.io/badge/GitHub-OptionsSimulator-7C5CFF?style=flat-square&logo=github&logoColor=white" /></a>
+      </p>
+      <ul>
+        <li><b>21 Deployed Intraday Strategies</b> (Momentum Breakouts, IV Crush, Mean Reversion, Gamma Scalps).</li>
+        <li><b>365-Day (1-Year) Backtest Matrix</b> verified against 1-minute historical candle data.</li>
+        <li><b>Real-Time Black-Scholes Greeks Engine</b> (Delta, Gamma, Theta, Vega).</li>
+        <li><b>Automated Risk Enforcement</b>: Dynamic Stop-Loss, Take-Profit, and Expiry Time-Exits.</li>
+        <li><b>Telegram Bot Approval & Supabase Audit</b> database persistence.</li>
+      </ul>
+      <p><b>Tech:</b> <code>Python</code> <code>FastAPI</code> <code>Black-Scholes</code> <code>Telegram API</code> <code>Supabase</code> <code>React</code></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### ☁️ Cloud & Platforms
-**Microsoft Azure (Primary):**
-![Azure App Service](https://img.shields.io/badge/Azure%20App%20Service-0078D4?style=flat-square&logo=microsoft-azure)
-![Azure AI Search](https://img.shields.io/badge/Azure%20AI%20Search-0078D4?style=flat-square&logo=microsoft-azure)
-![Azure Service Bus](https://img.shields.io/badge/Azure%20Service%20Bus-0078D4?style=flat-square&logo=microsoft-azure)
-![Azure AI Studio](https://img.shields.io/badge/Azure%20AI%20Studio-0078D4?style=flat-square&logo=microsoft-azure)
-![Azure Agents](https://img.shields.io/badge/Azure%20Agents-0078D4?style=flat-square&logo=microsoft-azure)
-![Logic Apps](https://img.shields.io/badge/Logic%20Apps-0078D4?style=flat-square&logo=microsoft-azure)
+### 📂 Curated Project Repositories
 
-**Data & Databases:**
-- Cosmos DB
-- SQL Server
-- Vector Indexes
-- Key Vault / Service Principal
-
-**Additional Platforms:**
-- Google Agent Platform
-- Google SDK CLI
-- Google Sandbox
-- AKeyless
+| Project | Tech Stack | Key Architectural Highlights | Links |
+|:---|:---|:---|:---:|
+| [**PulseHunter (TradeDashBoard)**](https://github.com/PARTHIBAKANNAN/TradeDashBoard) | `FastAPI` `WebSockets` `Gemini 3.6 Flash` `React` `Canvas` | Institutional momentum scanner monitoring **210+ stocks & canvas charts** with 250ms binary delta streams and Gemini AI regime copilot. | [Live Terminal](https://trading-dashboard-1.duckdns.org/) · [Code](https://github.com/PARTHIBAKANNAN/TradeDashBoard) |
+| [**NUKEBOX (OptionsSimulator)**](https://github.com/PARTHIBAKANNAN/OptionsSimulator) | `Python` `FastAPI` `Black-Scholes` `Telegram` `Supabase` | Autonomous derivatives execution engine with **21 strategies**, 365-day 1-min backtest matrix, Greeks sensitivity, and risk controls. | [Live Terminal](https://trading-dashboard-1.duckdns.org/options-simulator/) · [Code](https://github.com/PARTHIBAKANNAN/OptionsSimulator) |
+| [**parthibakannan-portfolio**](https://github.com/PARTHIBAKANNAN/parthibakannan-portfolio) | `React` `Vite` `Cloudflare AI` `CSS3` `Canvas` | Interactive Awwwards-grade command center with real-time telemetry, Strategy Simulator, interactive CLI terminal, and ASUS-style AI Cyber-Pet. | [Live Site](https://parthibakannan-portfolio.pages.dev/) · [Code](https://github.com/PARTHIBAKANNAN/parthibakannan-portfolio) |
+| [**TheraBot**](https://github.com/PARTHIBAKANNAN/therabot) | `React` `FastAPI` `GPT-4o` `Cosmos DB` `TypeScript` | Therapeutic AI platform with real-time sentiment analysis adapting conversational tone upon distress detection with goal tracking. | [Video Demo](https://drive.google.com/file/d/1N5gZzYloBTSR6ikDFGc8NInlk8w0Cofm/preview) · [Code](https://github.com/PARTHIBAKANNAN/therabot) |
+| [**BikeRideShare**](https://github.com/PARTHIBAKANNAN/BikeRideShare) | `Flask` `SQLAlchemy` `GPT-4` `JWT` `Swagger` | Smart ride-sharing platform using GPT-4 to compute route segment overlaps for commuter cost optimization with deterministic fallback. | [Code](https://github.com/PARTHIBAKANNAN/BikeRideShare) |
+| [**SignLanguageRecognition**](https://github.com/PARTHIBAKANNAN/SignLanguageRecognition) | `MediaPipe` `scikit-learn` `OpenCV` `Python` | Real-time webcam sign-language interpreter for full A–Z alphabet using landmark vector extraction and Random Forest classification. | [Code](https://github.com/PARTHIBAKANNAN/SignLanguageRecognition) |
+| [**CrewFix-HomeServiceApp**](https://github.com/PARTHIBAKANNAN/CrewFix-HomeServiceApp) | `Flask` `Vue.js` `Twilio OTP` `Google Chat API` | End-to-end home services booking platform with scheduling calendars, technician dispatch, and automated SMS OTP notifications. | [Code](https://github.com/PARTHIBAKANNAN/CrewFix-HomeServiceApp) |
+| [**MusicStreamingApp**](https://github.com/PARTHIBAKANNAN/MusicStreamingApp) | `Flask` `Flask-Login` `Jinja2` `SQLite` | Full-stack audio streaming platform with user playlist management, rating algorithms, and creator album ingestion pipeline. | [Code](https://github.com/PARTHIBAKANNAN/MusicStreamingApp) |
+| [**FlightTicketBookingBot**](https://github.com/PARTHIBAKANNAN/FlightTicketBookingBot) | `Dialogflow` `Python` `REST APIs` | Conversational airline booking engine with natural language intent extraction, entity slot filling, and structured reservation flows. | [Code](https://github.com/PARTHIBAKANNAN/FlightTicketBookingBot) |
 
 ---
 
-### 🔧 Languages & Backend
+### 🏢 Enterprise Gen AI Systems (Cognizant / Healthcare Platform)
 
-**Primary Languages:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)
-
-**Backend Frameworks:**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000?style=flat-square&logo=flask)
-![ASP.NET MVC](https://img.shields.io/badge/ASP.NET%20MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Web API](https://img.shields.io/badge/Web%20API-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-
-**API & Web Patterns:**
-- REST APIs
-- Server-Sent Events (SSE)
-- Core Java
+- **10L+ Enterprise Contract Search**: Hybrid RAG pipeline combining BM25 keyword search with Azure OpenAI vector embeddings on Azure AI Search. Sub-second queries with citation-backed snippets.
+- **Contract Chatbot (RAG)**: Conversational GPT-4o layer over the contract search index with Server-Sent Events (SSE) streaming answers in 3–5 seconds.
+- **PDF Compare Agent**: Semantic difference analyzer running asynchronous document diffs through Azure Service Bus queues with automated severity classification.
+- **SDLC Agentic AI Tool**: Autonomous Claude-powered development agent that ingests JIRA user stories, plans subtasks, writes patches, runs Playwright end-to-end tests, and opens PRs.
 
 ---
 
-### 🎨 Frontend & UI
+### 🛠️ Technical Arsenal
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=flat-square)
+<div align="center">
 
----
+| Domain | Technologies & Frameworks |
+|:---|:---|
+| **AI / LLM & RAG** | `Azure OpenAI` `GPT-4o / GPT-5` `Claude` `Google Gemini 3.6 Flash` `RAG` `Embeddings` `Vector Search` `Agentic AI` `LangChain` `HuggingFace` `MediaPipe` `scikit-learn` |
+| **Quant & Low-Latency** | `FYERS API v3` `WebSockets (ms binary)` `In-Memory Delta Engine` `Black-Scholes Greeks` `IRS & ORB Math` `HTML5 Canvas 2D` |
+| **Backend & Cloud** | `Python (FastAPI, Flask)` `.NET (C#, MVC, Web API)` `Azure App Service` `Azure AI Studio` `Azure Service Bus` `Cloudflare Workers AI` `Node.js` `REST` `SSE` |
+| **Databases & Persistence** | `SQL Server` `Cosmos DB` `Supabase (PostgreSQL)` `SQLite` `Vector Indexes` `In-Memory Caches` |
+| **Frontend** | `React` `Vue.js` `Angular` `HTML5 Canvas` `JavaScript (ES6+)` `TailwindCSS` |
+| **DevOps & QA** | `Git` `GitHub Actions` `TeamCity` `Octopus Deploy` `Playwright` `Selenium` `NUnit` `PyTest` `Snyk` |
 
-### 💾 Data & Databases
-
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![Cosmos DB](https://img.shields.io/badge/Cosmos%20DB-0078D4?style=flat-square&logo=microsoft-azure)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Vector Indexes](https://img.shields.io/badge/Vector%20Indexes-4169E1?style=flat-square)
+</div>
 
 ---
 
-### 🔄 DevOps & QA
+### 📜 Certifications & Verified Badges
 
-**Version Control & CI/CD:**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![TeamCity](https://img.shields.io/badge/TeamCity-000?style=flat-square)
-![Octopus Deploy](https://img.shields.io/badge/Octopus%20Deploy-2D3B6B?style=flat-square)
-
-**Testing & Quality:**
-![PyTest](https://img.shields.io/badge/PyTest-0A9EDC?style=flat-square&logo=pytest)
-![NUnit](https://img.shields.io/badge/NUnit-512BD4?style=flat-square)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-
-**Security & Monitoring:**
-![Snyk](https://img.shields.io/badge/Snyk-4C4A73?style=flat-square&logo=snyk)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=power-bi&logoColor=black)
+- 🎖️ **Anthropic**: [Claude Certified Architect — Foundations](https://www.credly.com/badges/60cdf07a-6f52-468e-8621-3463dd0921eb/public_url)
+- 🎖️ **Microsoft**: [AI-102: Azure AI Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-us/PARTHIBAKANNANS-2282/E41D379143EEA14C?sharingId=F58BA09119E4B72E)
+- 🎖️ **Microsoft**: [AI-900: Azure AI Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/PARTHIBAKANNANS-2282/41B9415EA58CF240?sharingId=F58BA09119E4B72E)
+- 🎖️ **Microsoft**: [AZ-900: Azure Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/PARTHIBAKANNANS-2282/9394338E42F3F76E?sharingId=F58BA09119E4B72E)
+- 🎓 **IIT Madras**: Diploma in Programming (Degree ID Verified)
 
 ---
 
-## 💼 Professional Experience
+### 📬 Get In Touch
 
-### **Cognizant Technology Solutions** — Chennai  
-**Gen AI Developer | .NET Developer**  
-*Oct 2024 – Present*
+- 🌐 **Portfolio**: [https://parthibakannan-portfolio.pages.dev/](https://parthibakannan-portfolio.pages.dev/)
+- 💼 **LinkedIn**: [linkedin.com/in/parthibakannan-s](https://www.linkedin.com/in/parthibakannan-s)
+- 📧 **Email**: [parthisivaram45@gmail.com](mailto:parthisivaram45@gmail.com)
+- 📱 **Phone**: `+91 91235 91335`
 
-**Enterprise Healthcare AI Platform (CVS Health)**
-- Building and shipping production Generative AI and agentic PoCs using Azure OpenAI, Python, React
-- Designed RAG pipelines with Azure AI Search and vector embeddings for semantic retrieval across 100L+ enterprise documents
-- Embedded LLM-powered features into production .NET MVC application without disrupting core architecture
-  - Document understanding & analysis
-  - Conversational workflows
-  - Automated reporting
-- Deployed Python AI services to Azure App Service with Cosmos DB backend
-- Managed CI/CD across Git, TeamCity, GitHub Actions, Octopus Deploy
-- Hardened code with NUnit tests and Snyk vulnerability remediation
-
-### **NEC Corporation India** — Chennai  
-**Automation Quality Analyst — Apprentice**  
-*Apr 2024 – Oct 2024*
-
-**Bausch & Lomb Client Project**
-- Transitioned from QA to development in 3 months, shipping .NET API endpoints and JavaScript features
-- Built Power BI dashboards for data-driven business decisions
-- Wrote Python automation scripts reducing manual QA effort across test cycles
-
----
-
-## 🎯 Featured Projects
-
-### **SDLC Agentic Workflow Tool**
-*Claude Code · Python · Playwright · JIRA API · SQLite*
-
-Enterprise agentic tool automating software delivery lifecycle with multi-agent orchestration:
-- **Orchestration:** Analyse, Implementation, QA agents coordinated via Claude Code
-- **Architecture:** Per-repo knowledge layer with debugger/reviewer subagents
-- **Quality Gates:** Human approval at each stage with Playwright QA agent auto-looping failing tests until all pass
-
----
-
-### **Contract Keyword Search Engine**
-*Azure OpenAI · Azure AI Search · RAG · App Service · Vector Embeddings*
-
-Semantic search engine for 100L+ enterprise documents:
-- RAG architecture enabling fast retrieval of specific legal clauses
-- Vector embeddings for semantic matching
-- Production deployment on Azure App Service
-- Grounded, cited responses for high-stakes document retrieval
-
----
-
-### **Contract PDF Comparison Tool**
-*Azure OpenAI · Azure Service Bus · Chunking · GPT-4 · Async Processing*
-
-AI-powered document analysis automating contract comparison:
-- Intelligent contract chunking and semantic comparison
-- Azure Service Bus async queuing for large-file processing at scale
-- Handles high-volume enterprise document workflows
-
----
-
-## 📚 Repository Links
-
-| Project | Language | Description |
-|---------|----------|-------------|
-| [TradeDashBoard](https://github.com/PARTHIBAKANNAN/TradeDashBoard) | Python | Real-time trading analytics with data visualization |
-| [SignLanguageRecognition](https://github.com/PARTHIBAKANNAN/SignLanguageRecognition) | Python | ML-powered sign language detection using computer vision & MediaPipe |
-| [LangchainOllama](https://github.com/PARTHIBAKANNAN/LangchainOllama) | Python | LLM integration & RAG pipelines with local LLM (Ollama) deployment |
-| [CrewFix-HomeServiceApp](https://github.com/PARTHIBAKANNAN/CrewFix-HomeServiceApp) | Vue.js | Full-stack home service marketplace with React/Vue frontend |
-| [MusicStreamingApp](https://github.com/PARTHIBAKANNAN/MusicStreamingApp) | HTML | Music streaming application frontend |
-| [CognizantGit](https://github.com/PARTHIBAKANNAN/CognizantGit) | Multi | Enterprise development and learning projects |
-| [parthibakannan-portfolio](https://github.com/PARTHIBAKANNAN/parthibakannan-portfolio) | Web | Professional portfolio website — [Live](https://parthibakannan-portfolio.pages.dev/) |
-| [TradeDashBoard](https://github.com/PARTHIBAKANNAN/TradeDashBoard) | Python | Trading analytics platform with modern UI |
-
----
-
-## 🌍 Languages
-
-- **English** (Fluent)
-- **Tamil** (Native)
-- **Telugu** (Native)
-- **German & Japanese** (Beginner)
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PARTHIBAKANNAN&show_icons=true&theme=dark&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PARTHIBAKANNAN&theme=dark&hide_border=true&layout=compact)
-
----
-
-## 🔗 Connect With Me
-
-| Platform | Link |
-|----------|------|
-| 🌐 **Portfolio** | [parthibakannan-portfolio.pages.dev](https://parthibakannan-portfolio.pages.dev/) |
-| 💼 **LinkedIn** | [parthibakannan-s](https://linkedin.com/in/parthibakannan-s/) |
-| 🐙 **GitHub (Primary)** | [@PARTHIBAKANNAN](https://github.com/PARTHIBAKANNAN) |
-| 🐙 **GitHub (Secondary)** | [@parthicts07](https://github.com/parthicts07) |
-| 📧 **Email** | parthibakannan.s@cognizant.com |
-| 📱 **Phone** | +91 91235 91335 |
-| 📍 **Location** | Chennai, India |
-
----
-
-## 💡 Currently Exploring & Building
-
-- Advanced agentic AI architectures and multi-agent orchestration
-- RAG optimization techniques for enterprise-scale document retrieval
-- LLM fine-tuning and prompt optimization strategies  
-- Cloud-native AI infrastructure and serverless patterns on Azure
-- Production-grade vector database implementations
-- Hybrid search techniques for semantic + keyword retrieval
-
----
-
-## 🚀 Open To
-
-- **Production-scale AI systems** — RAG, agentic workflows, embeddings
-- **Enterprise LLM integration** — Embedding AI into existing apps
-- **Open source AI/ML projects** — Contributions and collaboration
-- **Technical consultation** — Azure AI, LLM architecture, full-stack development
-- **Speaking & writing** — AI engineering, cloud architecture, best practices
-
----
-
-**Let's build something transformative! 🚀**
-
-*Last Updated: 2025-01-14*
+<div align="center">
+  <sub>Engineered with precision by Parthibakannan S · 2026</sub>
+</div>
