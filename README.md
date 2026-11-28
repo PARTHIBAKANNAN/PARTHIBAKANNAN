@@ -60,10 +60,6 @@
   </tr>
 </table>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PARTHIBAKANNAN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1FC7C0&icon_color=7C5CFF&text_color=c9d1d9" alt="GitHub Stats" width="60%" />
-</div>
-
 ---
 
 ### ⚡ Architectural Executive Overview
