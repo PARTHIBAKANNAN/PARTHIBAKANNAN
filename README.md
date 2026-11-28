@@ -46,7 +46,15 @@
     <td width="50%" align="center" valign="top">
       <h3>📈 Most Used Languages :</h3>
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PARTHIBAKANNAN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1FC7C0&text_color=c9d1d9" alt="Top Languages" width="100%" />
-      <br /><br />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>📊 GitHub Engineering Stats :</h3>
+      <img src="https://github-readme-stats.vercel.app/api?username=PARTHIBAKANNAN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1FC7C0&icon_color=7C5CFF&text_color=c9d1d9" alt="GitHub Stats" width="100%" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>🔥 Total Contributions & Streak :</h3>
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=PARTHIBAKANNAN&theme=tokyonight&hide_border=true&background=0D1117&ring=7C5CFF&fire=FF4B4B&currStreakLabel=1FC7C0" alt="GitHub Streak" width="100%" />
     </td>
   </tr>
@@ -270,3 +278,47 @@
 - **Conversational Contract Chatbot**: Dynamic prompt-assembly pipeline on GPT-4o that extracts top-K reranked passages into bounded context windows, streaming sourced legal answers via Server-Sent Events (SSE) in 3–5 seconds.
 - **Contract PDF Compare Agent**: Automated redline analyzer comparing amendments against base agreements. Dispatches asynchronous comparisons through Azure Service Bus queues and applies a custom rules engine to classify materiality risk.
 - **SDLC Agentic AI Tool**: Autonomous development accelerator powered by Claude 3.5 Sonnet. Automates the routine loop from Jira user stories to system architecture plans, code patch generation, Playwright regression execution, and GitHub PR creation.
+- [PDF / DOCX Ingestion] ↓ [text-embedding-3 + Semantic Chunking] ↓ [Azure AI Search (Hybrid BM25 + Vector Similarity)] ↓ [Cross-Encoder Reranking] ↓ [.NET Web API + GPT-4o Context Bounding] ↓ [Grounded Answers with Source Document Citations]
+
+</details>
+
+<details>
+<summary><b>📐 Black-Scholes Mathematical Engine & Quantitative Architecture — Click to Expand</b></summary>
+<br />
+
+The NUKEBOX derivative simulation core calculates theoretical options pricing and first/second-order risk sensitivities in pure memory:
+
+$$\Delta = \frac{\partial V}{\partial S}, \quad \Gamma = \frac{\partial^2 V}{\partial S^2}, \quad \Theta = -\frac{\partial V}{\partial t}, \quad \mathcal{V} = \frac{\partial V}{\partial \sigma}, \quad \rho = \frac{\partial V}{\partial r}$$
+
+- **Multi-Leg Quantitative Modeling**: Evaluates 44 strategy variants across Call and Put spreads, Iron Condors, Strangles, and Straddles over NIFTY, SENSEX, and BANKNIFTY.
+- **Live Binary Sockets**: Integrates Alice Blue binary feeds (<10ms quote updates) for sub-second quote refresh rates.
+- **Automated Risk Gates**: Enforces hard Stop-Loss (SL), Take-Profit (TP), and 15:15 IST automatic expiry square-off watchdogs with instant Telegram Bot alert dispatches and Supabase transaction logging.
+</details>
+
+<details>
+<summary><b>🎓 Academic & Professional Career Progression — Click to Expand</b></summary>
+<br />
+
+- **Oct 2024 – Present**: **Cognizant Technology Solutions** · Gen AI Developer & .NET Engineer
+- **Apr 2024 – Oct 2024**: **NEC Corporation India** · Automation Quality Analyst → Developer (Fast-Tracked)
+- **2021 – 2025**: **IIT Madras** · Diploma in Programming
+- **2023 – 2024**: **QSpiders** · Core Placement & Software Training
+- **2020 – 2024**: **Dr. M.G.R. Educational & Research Institute** · B.Tech, Computer Science & Engineering · **90% Distinction**
+- **2020**: **Lakshmi Matriculation Hr. Sec. School** · Class XII (Higher Secondary) · **84%**
+- **2018**: **Lakshmi Matriculation Hr. Sec. School** · Class X (SSLC) · **94%**
+</details>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=120&section=footer" width="100%" alt="Footer Banner" />
+
+  <p>
+    <b>Let's architect high-impact autonomous systems together.</b><br />
+    <a href="https://parthibakannan-portfolio.pages.dev/">🌐 Live Portfolio</a> · 
+    <a href="https://www.linkedin.com/in/parthibakannan-s">💼 LinkedIn</a> · 
+    <a href="mailto:parthisivaram45@gmail.com">📧 Email Me</a> · 
+    <a href="https://wa.me/919123591335">💬 WhatsApp</a>
+  </p>
+  <sub>Designed &amp; Engineered with precision by Parthibakannan S · Chennai, India</sub>
+</div>
