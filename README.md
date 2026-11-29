@@ -10,7 +10,7 @@
 
   <!-- High-Impact Action Badges -->
   <p align="center">
-    <a href="https://parthibakannan-portfolio.pages.dev/"><img src="https://img.shields.io/badge/🌐_Live_Portfolio-4353FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://parthibakannan-portfolio.pages.dev/"><img src="https://img.shields.io/badge/Live_Portfolio-4353FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/parthibakannan-s"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://wa.me/919123591335?text=Hi%20Parthibakannan,%20reaching%20out%20from%20your%20GitHub"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
     <a href="mailto:parthisivaram45@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
