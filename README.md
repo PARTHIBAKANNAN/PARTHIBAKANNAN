@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Animated Wave Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=220&section=header&text=Parthibakannan%20S&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Gen%20AI%20Developer%20%C2%B7%20Dot%20Net%20Developer%C2%B7%20Python%20Developer%20&descSize=16&descAlignY=58&descAlign=50" width="100%" alt="Parthibakannan S Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=220&section=header&text=Parthibakannan%20S&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Gen%20AI%20Developer%20%C2%B7%20Dot%20Net%20Developer%20%C2%B7%20Python%20Developer%20&descSize=16&descAlignY=58&descAlign=50" width="100%" alt="Parthibakannan S Header" />
 
   <!-- Animated Dynamic Typing Headline -->
   <a href="https://parthibakannan-portfolio.pages.dev/">
